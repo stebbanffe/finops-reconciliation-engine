@@ -1,0 +1,61 @@
+id_erp,fecha_contable,referencia,contraparte,monto_pen
+ERP-2000,2026-11-03,OP-1000,Telecomunicaciones Empresariales,6368.76
+ERP-2001,2026-11-24,OP-1001,Proveedor Logistico SAC,8228.71
+ERP-2002,2026-11-20,OP-1002,Distribuidora Andina,2870.64
+ERP-2003,2026-11-14,OP-1003,Consultoria Tributaria Peru,3243.34
+ERP-2004,2026-11-13,OP-1004,Distribuidora Andina,4070.79
+ERP-2005,2026-11-26,OP-1005,Distribuidora Andina,1732.09
+ERP-2006,2026-11-03,OP-1006,Proveedor Logistico SAC,1234.84
+ERP-2007,2026-11-21,OP-1007,Distribuidora Andina,4122.14
+ERP-2008,2026-11-07,OP-1008,Servicios Cloud Latam,2044.69
+ERP-2009,2026-11-03,OP-1009,Servicios Cloud Latam,5742.95
+ERP-2010,2026-11-16,OP-1010,Consultoria Tributaria Peru,3800.22
+ERP-2011,2026-11-30,OP-1011,Cliente Corporativo Alfa,7102.86
+ERP-2012,2026-11-23,OP-1012,Cliente Corporativo Alfa,5997.21
+ERP-2013,2026-11-23,OP-1013,Distribuidora Andina,2758.26
+ERP-2014,2026-11-22,OP-1014,Telecomunicaciones Empresariales,7099.37
+ERP-2015,2026-11-24,OP-1015,Proveedor Logistico SAC,6869.78
+ERP-2016,2026-11-16,OP-1016,Distribuidora Andina,3385.44
+ERP-2017,2026-11-04,OP-1017,Proveedor Logistico SAC,2557.54
+ERP-2018,2026-11-26,OP-1018,Distribuidora Andina,5848.84
+ERP-2019,2026-11-14,OP-1019,Telecomunicaciones Empresariales,1316.93
+ERP-2020,2026-11-16,OP-1020,Distribuidora Andina,1819.23
+ERP-2021,2026-11-12,OP-1021,Telecomunicaciones Empresariales,211.47
+ERP-2022,2026-11-06,OP-1022,Distribuidora Andina,6720.82
+ERP-2023,2026-11-28,OP-1023,Consultoria Tributaria Peru,5701.5
+ERP-2024,2026-11-24,OP-1024,Distribuidora Andina,6038.13
+ERP-2025,2026-11-20,OP-1025,Servicios Cloud Latam,6669.09
+ERP-2026,2026-11-13,OP-1026,Consultoria Tributaria Peru,3981.95
+ERP-2027,2026-11-25,OP-1027,Telecomunicaciones Empresariales,4898.99
+ERP-2028,2026-11-17,OP-1028,Servicios Cloud Latam,1317.3
+ERP-2029,2026-11-14,OP-1029,Consultoria Tributaria Peru,1106.33
+ERP-2030,2026-11-14,OP-1030,Servicios Cloud Latam,5731.16
+ERP-2031,2026-11-07,OP-1031,Consultoria Tributaria Peru,4083.65
+ERP-2032,2026-11-03,OP-1032,Consultoria Tributaria Peru,4869.72
+ERP-2033,2026-11-17,OP-1033,Distribuidora Andina,6537.74
+ERP-2034,2026-11-27,OP-1034,Consultoria Tributaria Peru,5449.9
+ERP-2035,2026-11-02,OP-1035,Servicios Cloud Latam,4772.39
+ERP-2036,2026-11-26,OP-1036,Proveedor Logistico SAC,4819.38
+ERP-2037,2026-11-25,OP-1037,Proveedor Logistico SAC,2687.98
+ERP-2038,2026-11-09,OP-1038,Distribuidora Andina,407.33
+ERP-2039,2026-11-19,OP-1039,Telecomunicaciones Empresariales,3796.59
+ERP-2040,2026-11-05,OP-1040,Proveedor Logistico SAC,1941.78
+ERP-2041,2026-11-23,OP-1041,Distribuidora Andina,3561.21
+ERP-2042,2026-11-22,OP-1042,Consultoria Tributaria Peru,7275.92
+ERP-2043,2026-11-11,OP-1043,Servicios Cloud Latam,2103.39
+ERP-2044,2026-11-03,OP-1044,Consultoria Tributaria Peru,636.83
+ERP-2045,2026-11-30,OP-1045,Servicios Cloud Latam,2499.56
+ERP-2046,2026-11-14,OP-1046,Consultoria Tributaria Peru,2601.51
+ERP-2047,2026-11-27,OP-1047,Cliente Corporativo Alfa,5677.0
+ERP-2048,2026-11-21,OP-1048,Cliente Corporativo Alfa,4801.22
+ERP-2049,2026-11-24,OP-1049,Servicios Cloud Latam,6695.55
+ERP-2050,2026-11-23,OP-1050,Distribuidora Andina,5697.02
+ERP-2051,2026-11-06,OP-1051,Telecomunicaciones Empresariales,3543.33
+ERP-2052,2026-11-11,OP-1052,Proveedor Logistico SAC,6947.07
+ERP-2053,2026-11-15,OP-1053,Consultoria Tributaria Peru,1544.22
+ERP-2054,2026-11-15,OP-1054,Distribuidora Andina,339.65
+ERP-2055,2026-11-02,OP-1055,Consultoria Tributaria Peru,901.9
+ERP-2056,2026-11-17,OP-1056,Cliente Corporativo Alfa,6181.7
+ERP-2057,2026-11-05,OP-1057,Distribuidora Andina,4006.67
+ERP-2058,2026-11-23,OP-1058,Servicios Cloud Latam,1496.62
+ERP-2059,2026-11-21,OP-1059,Cliente Corporativo Alfa,4333.72

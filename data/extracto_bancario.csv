@@ -1,0 +1,58 @@
+id_banco,fecha_valor,referencia,contraparte,monto_banco
+BNK-9000,2026-11-03,OP-1000,Telecomunicaciones Empresariales,6361.07
+BNK-9001,2026-11-27,OP-1005,Distribuidora Andina,1725.14
+BNK-9002,2026-11-26,OP-1036,Proveedor Logistico SAC,4816.19
+BNK-9003,2026-12-01,OP-1045,Servicios Cloud Latam,2489.12
+BNK-9004,2026-11-24,OP-1013,Distribuidora Andina,2758.26
+BNK-9005,2026-11-15,OP-1054,Distribuidora Andina,339.65
+BNK-9006,2026-11-19,OP-1033,Distribuidora Andina,6537.74
+BNK-9007,2026-11-21,OP-1048,Cliente Corporativo Alfa,4801.22
+BNK-9008,2026-11-25,OP-1012,Cliente Corporativo Alfa,5997.21
+BNK-9009,2026-11-05,OP-1057,Distribuidora Andina,4006.67
+BNK-9010,2026-11-14,OP-1046,Consultoria Tributaria Peru,2601.51
+BNK-9011,2026-11-23,OP-1050,Distribuidora Andina,5697.02
+BNK-9012,2026-11-07,OP-1031,Consultoria Tributaria Peru,4083.65
+BNK-9013,2026-11-14,OP-1003,Consultoria Tributaria Peru,3243.34
+BNK-9014,2026-11-12,OP-1052,Proveedor Logistico SAC,6947.07
+BNK-9015,2026-11-04,OP-1017,Proveedor Logistico SAC,2557.54
+BNK-9016,2026-11-08,OP-1008,Servicios Cloud Latam,2044.69
+BNK-9017,2026-11-03,OP-1006,Proveedor Logistico SAC,1234.84
+BNK-9018,2026-11-05,OP-1040,Proveedor Logistico SAC,1941.78
+BNK-9019,2026-11-14,OP-1004,Distribuidora Andina,4070.79
+BNK-9020,2026-11-13,OP-1043,Servicios Cloud Latam,2103.39
+BNK-9021,2026-11-14,OP-1019,Telecomunicaciones Empresariales,1316.93
+BNK-9022,2026-11-27,OP-1034,Consultoria Tributaria Peru,5449.9
+BNK-9023,2026-11-25,OP-1058,Servicios Cloud Latam,1496.62
+BNK-9024,2026-11-22,OP-1025,Servicios Cloud Latam,6669.09
+BNK-9025,2026-11-18,OP-1056,Cliente Corporativo Alfa,6181.7
+BNK-9026,2026-11-24,OP-1015,Proveedor Logistico SAC,6869.78
+BNK-9027,2026-11-25,OP-1027,Telecomunicaciones Empresariales,4898.99
+BNK-9028,2026-11-04,OP-1009,Servicios Cloud Latam,5742.95
+BNK-9029,2026-11-15,OP-1030,Servicios Cloud Latam,5731.16
+BNK-9030,2026-11-13,OP-1026,Consultoria Tributaria Peru,3981.95
+BNK-9031,2026-11-16,OP-1016,Distribuidora Andina,3385.44
+BNK-9032,2026-11-24,OP-1024,Distribuidora Andina,6038.13
+BNK-9033,2026-11-04,OP-1055,Consultoria Tributaria Peru,901.9
+BNK-9034,2026-11-30,OP-1011,Cliente Corporativo Alfa,7102.86
+BNK-9035,2026-11-03,OP-1032,Consultoria Tributaria Peru,4869.72
+BNK-9036,2026-11-15,OP-1053,Consultoria Tributaria Peru,1544.22
+BNK-9037,2026-11-25,OP-1041,Distribuidora Andina,3561.21
+BNK-9038,2026-11-25,OP-1037,Proveedor Logistico SAC,2687.98
+BNK-9039,2026-11-14,OP-1029,Consultoria Tributaria Peru,1106.33
+BNK-9040,2026-11-03,OP-1044,Consultoria Tributaria Peru,636.83
+BNK-9041,2026-11-24,OP-1001,Proveedor Logistico SAC,8228.71
+BNK-9042,2026-11-13,OP-1021,Telecomunicaciones Empresariales,211.47
+BNK-9043,2026-11-20,OP-1002,Distribuidora Andina,2870.64
+BNK-9044,2026-11-27,OP-1047,Cliente Corporativo Alfa,5677.0
+BNK-9045,2026-11-21,OP-1039,Telecomunicaciones Empresariales,3796.59
+BNK-9046,2026-11-02,OP-1035,Servicios Cloud Latam,4772.39
+BNK-9047,2026-11-29,OP-1023,Consultoria Tributaria Peru,5701.5
+BNK-9048,2026-11-25,OP-1049,Servicios Cloud Latam,6695.55
+BNK-9049,2026-11-16,OP-1010,Consultoria Tributaria Peru,3800.22
+BNK-9050,2026-11-08,OP-1022,Distribuidora Andina,6720.82
+BNK-9051,2026-11-26,OP-1018,Distribuidora Andina,5848.84
+BNK-9052,2026-11-23,OP-1059,Cliente Corporativo Alfa,4333.72
+BNK-9053,2026-11-16,OP-1020,Distribuidora Andina,1819.23
+BNK-9991,2026-11-15,OP-1054,Distribuidora Andina,339.65
+BNK-9992,2026-11-28,ITF-MENSUAL,Cargo Automatico Banco,48.5
+BNK-9993,2026-11-29,COM-MANT-CTA,Comision Mantenimiento,125.0
